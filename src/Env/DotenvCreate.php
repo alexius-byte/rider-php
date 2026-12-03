@@ -12,7 +12,7 @@ class DotenvCreate
 
     public function comment(string $text): void
     {
-        $this->lines[] = "# $text";
+        $this->lines[] = $text;
     }
 
     public function add(string $key, string $value): void

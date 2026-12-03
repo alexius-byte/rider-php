@@ -3,3 +3,4 @@
 vendor/
 public/index.php
 src/Test/*
+resources/
